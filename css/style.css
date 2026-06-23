@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin+Sketch:wght@400;700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+	--color-aqua:#00d9d9;
+	--color-titulos:#000;
+	--color-contenido: #2d2d2d;
+	--bg-header:#000;
+	--bg-footer:#222222;
+}
+body{
+	color:var(--color-contenido);
+	
+}
+
+header{
+	background-color: var(--bg-header);
+	padding: 20px 0;
+}
+
+
+
+#carouselExam h2{
+	font-family: "Montserrat", sans-serif;
+	text-align: left;
+	font-size: 70px;
+	
+}
+#carouselExam p{
+	text-align: left;
+	font-style: italic;
+	font-family: "Noto Serif", serif;
+}
+#services{
+	padding-left: 25px;
+	padding-right: 25px;
+	padding-top: 50px;
+	padding-bottom: 50px;
+}
+
+#services h6{
+	text-align: justify;
+	padding-left: 50px;
+	padding-bottom: 25px;
+	font-family: "Montserrat", sans-serif;
+}
+#services p{
+	font-family: "Raleway", sans-serif;
+	font-size: 13px;
+	
+}
+
+#article{
+	padding-left: 25px;
+}
+#about{
+	padding:55px;
+}
+#about h4{
+	font-family: "Montserrat", sans-serif;
+}
+#about h5{
+	padding-top: 5px;
+	padding-bottom: 5px;
+	font-style: italic;
+	font-family: "Noto Serif", serif;
+}
+#about p{
+	font-family: "Raleway", sans-serif;
+	font-size: 12px;
+}
+#doctors{
+	padding: 55px;
+	
+}
+#doctors h4{
+	text-align: center;
+	font-family: "Montserrat", sans-serif;
+}
+#doctors h5{
+	text-align: center;
+	font-style: italic;
+	font-family: "Noto Serif", serif;
+}
+#doctors h6{
+	font-family: "Montserrat", sans-serif;
+	text-align: center;
+	padding-bottom: 5px;
+	padding-top: 10px;
+}
+#doctors img{
+	padding-bottom: 5px;
+}
+#doctors p{
+	text-align: center;
+	font-style: italic;
+	font-family: "Noto Serif", serif;
+}
+
+#testimonios{
+	padding: 125px 150px 125px 150px;
+	background-color: #F9F9F9;
+}
+#testimonios p{
+	text-align: center;
+	font-style: italic;
+	font-family: "Noto Serif", serif;
+}
+#testimonios img{
+	padding-left: 500px;
+	padding-bottom: 15px;
+}
+#testimonios h6{
+	font-family: "Montserrat", sans-serif;
+	text-align: center;
+}
+#testimonios ul{
+	align-content: center;
+	padding-left: 425px;
+}
+footer{
+	background-color: var(--bg-footer);
+	color: #888;
+	padding: 30px 0;
+	font-size: 13px;
+	font-weight: 600;
+	text-align: center;
+}
+footer p span{
+	color: var(--color-aqua);
+}
+footer #copy{
+	padding: 20px 0;
+	margin-top: 5%;
+	color: #fff;
+	border-top: 1px dashed rgba(255, 255, 255, 0.15);
+}
+footer p{
+	padding-top: 20px;
+	text-align: left;
+	
+}
+
+footer h6{
+	font-family: "Montserrat", sans-serif;
+	text-align: left;
+}
+
+footer li{
+text-align: left;
+}
+footer ul{
+	padding-right: 455px;
+}
+
+
+
+
+
